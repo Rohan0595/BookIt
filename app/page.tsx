@@ -170,7 +170,7 @@ export default function Home() {
                     </div>
                     <div className="flex items-center justify-between pt-2 border-t border-border">
                       <div>
-                        <div className="text-2xl font-bold text-primary">${experience.price}</div>
+                        <div className="text-2xl font-bold text-primary">₹{experience.price}</div>
                         <div className="text-xs text-muted-foreground">per person</div>
                       </div>
                       <div className="text-right">

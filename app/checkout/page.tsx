@@ -228,9 +228,9 @@ export default function CheckoutPage() {
                       >
                         <div className="flex items-center justify-between mb-1">
                           <span className="font-mono font-semibold text-sm">FLAT50</span>
-                          <span className="text-xs text-green-600 font-medium">$50 OFF</span>
+                          <span className="text-xs text-green-600 font-medium">₹50 OFF</span>
                         </div>
-                        <p className="text-xs text-muted-foreground">Get $50 off</p>
+                        <p className="text-xs text-muted-foreground">Get ₹50 off</p>
                       </button>
                       <button
                         type="button"
@@ -268,17 +268,17 @@ export default function CheckoutPage() {
                 <div className="space-y-2">
                   <div className="flex justify-between text-sm">
                     <span className="text-muted-foreground">Subtotal</span>
-                    <span>${(bookingData.price * bookingData.participants).toFixed(2)}</span>
+                    <span>₹{(bookingData.price * bookingData.participants).toFixed(2)}</span>
                   </div>
                   {discount > 0 && (
                     <div className="flex justify-between text-sm text-green-600">
                       <span>Discount</span>
-                      <span>-${discount.toFixed(2)}</span>
+                      <span>-₹{discount.toFixed(2)}</span>
                     </div>
                   )}
                   <div className="border-t border-border pt-2 flex justify-between font-bold">
                     <span>Total</span>
-                    <span className="text-primary text-lg">${finalPrice.toFixed(2)}</span>
+                    <span className="text-primary text-lg">₹{finalPrice.toFixed(2)}</span>
                   </div>
                 </div>
 

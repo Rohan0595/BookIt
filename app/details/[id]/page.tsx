@@ -164,7 +164,7 @@ export default function DetailsPage() {
                 <div className="border-t border-border pt-4">
                   <div className="flex justify-between mb-2">
                     <span className="text-muted-foreground">Price per person</span>
-                    <span className="font-semibold">${experience.price}</span>
+                    <span className="font-semibold">₹{experience.price}</span>
                   </div>
                   <div className="flex justify-between mb-4">
                     <span className="text-muted-foreground">Participants</span>
@@ -172,7 +172,7 @@ export default function DetailsPage() {
                   </div>
                   <div className="flex justify-between text-lg font-bold">
                     <span>Total</span>
-                    <span className="text-primary">${experience.price * participants}</span>
+                    <span className="text-primary">₹{experience.price * participants}</span>
                   </div>
                 </div>
 

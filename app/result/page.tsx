@@ -84,7 +84,7 @@ export default function ResultPage() {
                   </div>
                   <div className="border-t border-border pt-3 flex justify-between">
                     <span className="text-muted-foreground">Total Amount</span>
-                    <span className="font-bold text-lg text-primary">${booking.totalPrice.toFixed(2)}</span>
+                    <span className="font-bold text-lg text-primary">₹{booking.totalPrice.toFixed(2)}</span>
                   </div>
                 </div>
 
